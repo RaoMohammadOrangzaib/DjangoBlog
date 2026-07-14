@@ -1,0 +1,19 @@
+# Database
+
+
+# Media
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
